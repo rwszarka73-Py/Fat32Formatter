@@ -1,0 +1,22 @@
+{
+  "name": "Fat32Formatter",
+  "title": "FAT32 Formatter",
+  "version": "1.0.0",
+  "description": "Formats USB drives and SD cards as FAT32, including drives over 32 GB.",
+  "company": "",
+  "copyright": "",
+  "icon": "icon.svg",
+  "startup": "main.py",
+  "startupForm": "",
+  "interpreter": "",
+  "args": "",
+  "workingDir": "",
+  "env": "",
+  "publishSingleFile": false,
+  "publishDeb": true,
+  "external": false,
+  "references": [],
+  "settings": [],
+  "saveSettingsOnExit": true,
+  "resources": []
+}
